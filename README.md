@@ -11,6 +11,18 @@ Gain more practical experience by using this repository that contains a Python W
 1. Enable your [GitHub Copilot service](https://github.com/github-copilot/signup)
 1. Open [this repository with Codespaces](https://codespaces.new/MicrosoftDocs/mslearn-copilot-codespaces-python)
 
+## Running locally
+
+1. Activate the Python virtual environment if it exists:
+   - `source /home/vscode/venv/bin/activate`
+1. Install dependencies:
+   - `python -m pip install -r requirements.txt`
+1. Start the app:
+   - `uvicorn main:app --reload`
+   - If `uvicorn` is not found, use `python -m uvicorn main:app --reload`
+1. Open the API docs in your browser:
+   - `http://127.0.0.1:8000/docs`
+
 ## 💪🏽 Exercise
 The current API is not exposing country/{country} which needs to be implemented to list cities. The route should allow only GET HTTP requests with a JSON response providing information from the historical high and low for that country, city, and given month.
 
